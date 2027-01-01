@@ -1,0 +1,8 @@
+/target/
+/Forma.exe
+*.pdb
+*.obj
+*.res
+.env
+.vs/
+.idea/
